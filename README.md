@@ -1,44 +1,40 @@
-## Hi there 👋
+👋 Hi, I'm Omkar Kudtarkar
 
-<!--
-**Omkarkudtarkar/omkarkudtarkar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 DevOps & Cloud Enthusiast
+💻 MCA Graduate | Python Developer
+☁️ AWS | Docker | Terraform | CI/CD
 
-Here are some ideas to get you started:
+I enjoy building applications, automating workflows,
+working with cloud infrastructure, and learning DevOps
+practices.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ... 
+🛠️ Technologies
 
+DevOps
+Git • GitHub Actions • Docker • Jenkins • Terraform • Linux
 
+Cloud
+AWS • Azure
 
-### 🛠️ Tech I Work With
+Development
+Python • Flask • Java • Spring Boot • JavaScript • React • Node.js
 
-#### 💻 Languages & Development
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
-</p>
+Databases
+MySQL • MongoDB • SQLite
 
-#### ☁️ Cloud & DevOps
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,terraform,jenkins,githubactions,linux" />
-</p>
+🚀 Featured Projects
 
-#### ⚛️ Frameworks
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,spring,flask,django" />
-</p>
+• DevOps CI/CD Pipeline
+• Terraform AWS Infrastructure
+• Answer Retrieval System
+• Complaint Management System
+• Event Management System
 
-#### 🗄️ Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite" />
-</p>
+📚 Currently Learning
 
-#### 🔧 Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
+Kubernetes • AWS • Terraform • CI/CD • Linux
+
+📫 Connect With Me
+
+LinkedIn • GitHub • Portfolio
+
