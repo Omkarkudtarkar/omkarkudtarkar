@@ -12,5 +12,33 @@ Here are some ideas to get you started:
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ⚡ Fun fact: ... 
+
+
+
+### 🛠️ Tech I Work With
+
+#### 💻 Languages & Development
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
+</p>
+
+#### ☁️ Cloud & DevOps
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,terraform,jenkins,githubactions,linux" />
+</p>
+
+#### ⚛️ Frameworks
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,spring,flask,django" />
+</p>
+
+#### 🗄️ Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite" />
+</p>
+
+#### 🔧 Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
